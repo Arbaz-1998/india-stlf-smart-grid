@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or findings, please cite it as below."
+type: software
+title: "Machine Learning Based Short-Term Load Prediction for Smart Grids in Urban India"
+abstract: >
+  A complete machine learning pipeline for short-term electricity generation
+  forecasting across all 33 Indian states using CEA/NDAP data. XGBoost achieves
+  4.93% MAPE on held-out test data (July 2025 – January 2026), satisfying the
+  CERC 5% operational accuracy threshold, and projects ₹7,304 Crore in annual
+  DSM penalty savings at national scale.
+authors:
+  - family-names: Mirza
+    given-names: Arbazbeg N
+    affiliation: PDEU School of Management
+date-released: "2026-04-01"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Arbaz-1998/india-stlf-smart-grid"
+keywords:
+  - machine learning
+  - short-term load forecasting
+  - smart grid
+  - XGBoost
+  - electricity generation
+  - India
+  - CEA
+  - NDAP
+  - DSM
+  - CERC
